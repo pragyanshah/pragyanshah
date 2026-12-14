@@ -1,121 +1,88 @@
 <p align="center">
-  <img src="./assets/hero-3d-banner.jpg" alt="Pragyan Shah — 3D Web, Full-Stack & Embedded IoT" width="100%" />
+  <img src="./assets/hero-3d-banner.jpg" alt="Pragyan Shah — IT Student at GPP • 3D Web • Full-Stack • IoT" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/pragyanshah">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=3D+Web+%26+Three.js+Architect+%E2%9A%99%EF%B8%8F;Full-Stack+JavaScript+%26+Backend+Builder+%F0%9F%9A%80;Embedded+ESP32+%26+Biometric+IoT+Engineer+%F0%9F%94%8C" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=00F5D4&center=true&vCenter=true&width=760&lines=I'm+Pragyan+Shah+%E2%80%94+IT+Student+at+GPP+%F0%9F%8E%93;3D+Web+%26+Three.js+Simulator+Builder+%F0%9F%9B%B0%EF%B8%8F;Full-Stack+Web+%26+Embedded+ESP32+IoT+Developer+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pragyanshah&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" alt="Profile Views" />
   <a href="https://rocket-forge-3-d.vercel.app">
-    <img src="https://img.shields.io/badge/LIVE_3D_DEMO-RocketForge_3D-00F5D4?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="RocketForge 3D Live Demo" />
+    <img src="https://img.shields.io/badge/LAUNCH_3D_APP-RocketForge_3D-00F5D4?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="RocketForge 3D Live App" />
   </a>
   <a href="https://github.com/pragyanshah?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-Explore_All-58A6FF?style=for-the-badge&logo=github&logoColor=0D1117" alt="Explore Repositories" />
+    <img src="https://img.shields.io/badge/ALL_REPOSITORIES-GitHub-8957E5?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="All Repositories" />
   </a>
 </p>
 
 <p align="center">
-  <img src="./assets/cyber-divider.svg" width="100%" alt="" />
+  <img src="./assets/3d-hologram-deck.gif" alt="3D Hologram Telemetry Deck" width="100%" />
 </p>
 
-## ⚡ Engineering Focus
+## 👨‍💻 About Me
 
-I build across **interactive 3D web graphics**, **full-stack web applications**, and **connected embedded hardware**:
+> **I am Pragyan Shah, an Information Technology (IT) student at GPP**, building interactive **3D web experiences**, **full-stack web applications**, and **smart embedded IoT systems**.
 
-- 🛰️ **3D Web & Simulation** — Interactive CAD builders, WebGL scenes, and physics-driven browser experiences with `Three.js` and `React`.
-- 🔧 **Embedded Systems & IoT** — Firmware and local Wi-Fi dashboards on `ESP32` (`C++`, `LittleFS`) bridged cleanly to cloud spreadsheets without third-party IoT lock-in.
-- 🌐 **Full-Stack Systems** — REST APIs, authentication, database persistence (`MongoDB`, `PostgreSQL`, `SQLite`), and media pipelines (`Express`, `Node.js`, `Cloudinary`).
+- 🛰️ **3D Web & Simulation** — Interactive CAD builders, WebGL scenes, and physics-driven browser experiences powered by `Three.js` and `React`.
+- 🔧 **Embedded Systems & IoT** — Biometric hardware and local Wi-Fi dashboards on `ESP32` (`C++`, `LittleFS`) synced directly to cloud spreadsheets.
+- 🌐 **Full-Stack Engineering** — End-to-end backends, authentication, databases (`MongoDB`, `PostgreSQL`, `SQLite`), and media pipelines (`Node.js`, `Express`, `Cloudinary`).
 
 <p align="center">
   <img src="./assets/cyber-divider.svg" width="100%" alt="" />
 </p>
 
-<!--
-UNCOMMENT THIS SECTION AFTER ADDING .github/workflows/profile-3d.yml AND RUNNING THE WORKFLOW ONCE:
-## 🧊 3D Contribution Skyline
-
-> Automatically updated every day via GitHub Actions (`yoshi389111/github-profile-3d-contrib`).
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="Pragyan Shah 3D Contribution Skyline" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
-  </picture>
-</p>
-
-<details>
-<summary>🎨 Alternate 3D Skyline Themes (GitBlock • Seasonal • Night Rainbow)</summary>
-<br />
-
-**GitBlock Edition**
-<p align="center">
-  <img src="./profile-3d-contrib/profile-gitblock.svg" alt="3D Contribution GitBlock" width="100%" />
-</p>
-
-**Night Rainbow Edition**
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Night Rainbow" width="100%" />
-</p>
-
-**Seasonal Animated Edition**
-<p align="center">
-  <img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D Contribution Seasonal Animated" width="100%" />
-</p>
-
-</details>
-
-<p align="center">
-  <img src="./assets/cyber-divider.svg" width="100%" alt="" />
-</p>
--->
-
-## 🚀 Featured Projects
+## 🚀 3D Project Showcase
 
 <table>
-  <thead>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">What It Does</th>
-      <th align="left">Core Stack</th>
-      <th align="center">Links</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>🛰️ RocketForge-3D</strong></td>
-      <td>Interactive 3D Rocket CAD Builder, AI Aerospace Architect, Physics Flight Simulator &amp; Rocketry Academy.</td>
-      <td><code>React 19</code> <code>Three.js</code> <code>Vite</code> <code>Express</code> <code>MongoDB</code></td>
-      <td align="center">
-        <a href="https://github.com/pragyanshah/RocketForge-3D">Code</a> •
-        <a href="https://rocket-forge-3-d.vercel.app"><strong>Live 3D App</strong></a>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>🔐 SMART-ATTENDANCE-SYSTEM</strong></td>
-      <td>ESP32 + R307S biometric attendance terminal with local Wi-Fi web dashboard, LittleFS storage, and live Google Sheets sync.</td>
-      <td><code>C++</code> <code>ESP32</code> <code>Arduino</code> <code>LittleFS</code> <code>Google Sheets</code></td>
-      <td align="center">
-        <a href="https://github.com/pragyanshah/SMART-ATTENDANCE-SYSTEM">Code</a>
-      </td>
-    </tr>
-    <tr>
-      <td><strong>🛒 rajshree-web-</strong></td>
-      <td>Full-stack electronics storefront featuring product catalog management, WhatsApp ordering flow, and an admin panel.</td>
-      <td><code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Cloudinary</code></td>
-      <td align="center">
-        <a href="https://github.com/pragyanshah/rajshree-web-">Code</a>
-      </td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/pragyanshah/RocketForge-3D">
+        <img src="./assets/project-rocketforge-3d.jpg" alt="RocketForge-3D" width="100%" />
+      </a>
+      <br /><br />
+      <strong>🛰️ RocketForge-3D</strong>
+      <br />
+      <sub>Interactive 3D Rocket CAD Builder, AI Aerospace Architect, Physics Flight Simulator &amp; Rocketry Academy.</sub>
+      <br /><br />
+      <code>React 19</code> <code>Three.js</code> <code>Vite</code> <code>Express</code> <code>MongoDB</code>
+      <br /><br />
+      <a href="https://github.com/pragyanshah/RocketForge-3D"><strong>Code</strong></a> •
+      <a href="https://rocket-forge-3-d.vercel.app"><strong>Live 3D App ↗</strong></a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/pragyanshah/SMART-ATTENDANCE-SYSTEM">
+        <img src="./assets/project-smart-iot-3d.jpg" alt="SMART-ATTENDANCE-SYSTEM" width="100%" />
+      </a>
+      <br /><br />
+      <strong>🔐 SMART-ATTENDANCE-SYSTEM</strong>
+      <br />
+      <sub>ESP32 + R307S biometric attendance terminal with local Wi-Fi dashboard, LittleFS storage &amp; live Google Sheets sync.</sub>
+      <br /><br />
+      <code>C++</code> <code>ESP32</code> <code>Arduino</code> <code>LittleFS</code> <code>IoT</code>
+      <br /><br />
+      <a href="https://github.com/pragyanshah/SMART-ATTENDANCE-SYSTEM"><strong>Code ↗</strong></a>
+    </td>
+    <td width="33.3%" align="center" valign="top">
+      <a href="https://github.com/pragyanshah/rajshree-web-">
+        <img src="./assets/project-rajshree-3d.jpg" alt="rajshree-web-" width="100%" />
+      </a>
+      <br /><br />
+      <strong>🛒 rajshree-web-</strong>
+      <br />
+      <sub>Full-stack electronics storefront with product catalog, WhatsApp ordering flow &amp; admin management panel.</sub>
+      <br /><br />
+      <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Cloudinary</code>
+      <br /><br />
+      <a href="https://github.com/pragyanshah/rajshree-web-"><strong>Code ↗</strong></a>
+    </td>
+  </tr>
 </table>
 
 <details>
-<summary>📂 Other Repositories (Early / Starter Builds)</summary>
+<summary>📂 More Repositories (Early / Starter Builds)</summary>
 <br />
 
 | Repository | Notes | Link |
@@ -176,12 +143,13 @@ Browse everything at [github.com/pragyanshah?tab=repositories](https://github.co
 </p>
 
 <!--
-UNCOMMENT THIS SECTION AFTER ADDING .github/workflows/snake.yml AND RUNNING THE WORKFLOW ONCE:
+UNCOMMENT AFTER ADDING .github/workflows/profile-3d.yml AND RUNNING IT ONCE:
+## 🧊 3D Contribution Skyline
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pragyanshah/pragyanshah/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pragyanshah/pragyanshah/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/pragyanshah/pragyanshah/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="Pragyan Shah 3D Contribution Skyline" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
   </picture>
 </p>
 -->
