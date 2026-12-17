@@ -10,6 +10,9 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=pragyanshah&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" alt="Profile Views" />
+  <a href="https://pragyan-portfolio-6ray.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-Pragyan_Shah-FF6B35?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Live Portfolio" />
+  </a>
   <a href="https://rocket-forge-3-d.vercel.app">
     <img src="https://img.shields.io/badge/LAUNCH_3D_APP-RocketForge_3D-00F5D4?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="RocketForge 3D Live App" />
   </a>
@@ -87,6 +90,7 @@
 
 | Repository | Notes | Link |
 | :--- | :--- | :---: |
+| **pragyan-portfolio** | Personal developer portfolio (React, Vite, Three.js) | [Repo](https://github.com/pragyanshah/pragyan-portfolio) · [Live](https://pragyan-portfolio-6ray.vercel.app/) |
 | **IndNexus-Solution** | Early project workspace | [Repo](https://github.com/pragyanshah/IndNexus-Solution) |
 | **electronic-web** | Static web starter (`index.html`) | [Repo](https://github.com/pragyanshah/electronic-web) |
 
